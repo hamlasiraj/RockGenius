@@ -111,5 +111,3 @@ RockGenius is designed for:
 ## ⚠️ Disclaimer
 
 RockGenius is intended as an engineering calculation and educational support tool. Its results should be interpreted alongside appropriate geological investigations, engineering judgment, and applicable technical standards.
-
-\<p align="center">   \<b>RockGenius — Simplifying Rock Mass Classification.\</b> \</p>
