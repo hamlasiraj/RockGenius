@@ -1,4 +1,6 @@
-# 🪨 RockGenius
+# RockGenius
+
+![RockGenius Banner](assets/images/banner.jpeg)
 
 ### Rock Mass Classification Toolkit
 
